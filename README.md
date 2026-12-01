@@ -66,7 +66,7 @@ Accomplishments for November 23:
 -Added colliders and rigidbody's to object's in the hierarchy. 
 
 
-### W9
+### W10
 Google Drawing for Item Rarity:
 https://docs.google.com/drawings/d/1n_HUxweaknAF5YEwXf-8vnfUesHdTB-Y750CszYdGYg/edit?usp=sharing
 
