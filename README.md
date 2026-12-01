@@ -65,6 +65,21 @@ Accomplishments for November 23:
 
 -Added colliders and rigidbody's to object's in the hierarchy. 
 
+
+### W9
+Google Drawing for Item Rarity:
+https://docs.google.com/drawings/d/1n_HUxweaknAF5YEwXf-8vnfUesHdTB-Y750CszYdGYg/edit?usp=sharing
+
+Accomplishments for November 30:
+
+-Added background music that plays the entire game
+
+-Fixed minor animation issues
+
+-Fixed error where explosions wouldn't show
+
+-Added explosions when destroying objects
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
